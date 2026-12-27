@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Real-time scheduler</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/public/base.css"><link rel="stylesheet" href="/public/style.css">
+</head><body>
+<header><h1>Real-time scheduler</h1><div class="pick"><label for="which">System</label><select id="which"></select></div></header>
+<main>
+  <section class="sum"><p id="verdict" role="status"></p><p id="sub" class="hint"></p></section>
+  <section><div class="bar"><h2>Which task runs</h2><fieldset class="acts" aria-label="Lock rule"><label class="on"><input type="radio" name="p" value="plain" checked>No rule</label><label class="on"><input type="radio" name="p" value="inherit">Priority inheritance</label><label class="on"><input type="radio" name="p" value="ceiling">Priority ceiling</label></fieldset></div>
+    <div id="time" class="art" tabindex="0" role="region" aria-label="Time line"></div><p class="key"><span class="k1">Runs</span><span class="k2">Runs and holds a lock</span><span class="k3">Waits for a lock</span><span class="k4">Ready, but another task runs</span></p></section>
+  <section><h2>Response time</h2><div class="art"><table id="table"></table></div><p class="hint note">One tick is one millisecond.</p></section>
+</main>
+<script type="module" src="/public/app.js"></script>
+</body></html>

@@ -1,0 +1,4 @@
+node_modules/
+.claude/
+report/report.html
+build/

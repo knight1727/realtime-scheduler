@@ -1,0 +1,15 @@
+{
+  "name": "realtime-scheduler",
+  "version": "1.0.0",
+  "description": "Fixed-priority kernel in C with worst-case response time analysis",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "experiments": "node scripts/experiments.js"
+  }
+}
